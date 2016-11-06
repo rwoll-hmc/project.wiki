@@ -34,12 +34,45 @@ the script "highlighted" and the next cue.
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+While thinking about my "ideal demo" I jumped ahead of myself and stated conflating
+the presentation layer DSL and the actual implementation. Since I'd like to eventually
+create a web app and am familiar with JavaScript and Node.js, I invested quite a
+bit of time this week in trying to get FlowType to work for my purposes. (FlowType
+is a layer on top of JavaScript that allows you to type-annotate your JS.) After
+using it to try to code up the AST for my project and some experiments with its,
+typing system, I have decided that it would be best for me to go back to using
+Haskell AST I had started. I think my comfort with the langugae will help serve
+my goals in this project well in which I want to create a working prototype
+that I could come back to later. Realisticlly, reflecting on my timeline, creating
+a web app, is likely outside the scope of this project; perhaps what I will do
+is have all the backend done by Haskell and then serialize it into a format that
+I could layout nicely in a web page&mdash;it won't be interactive as I imagined,
+but I think its the safer use of my time.
+
+This week, I've also spent time examining my old prompt books and cue sheets
+from designers to try to determine the basic features I will need beyond what I
+had originally thought about to allow them to be expressive.
+(More details: [[Design and Implementation entry|Design-and-Implementation]])
+One thing I noticied, is designers really like specific cue numbers formatted
+in unique ways. For instance, some designers will use the first two digits
+of their cue number to correspond the page number and then the latter parts to
+correspon to the percentage of the way down the page the cue should roughly
+appear. Since this was not someting, I had originally though about it was a good
+excersize and use of time to look through the books. Another thing I noticed is
+that prompt books will rarely list the cues that are on timed follows if they
+are in regards to lighting since it would simply be preprogrammed and not called.
+With this in mind, I will plan to add different options for including/excluding
+cues from summaries.
+
+This week I also began looking into a parsing library to use for my project. I
+originally thought I would write my own, but using a library will (1) force me
+to learn a new technology and method (parser generators vs. parser combinators)
+and (2) help me avoid reimplementing the wheel on a time crunch. After playing
+with Parsec, I decided to experiment with the [Alex/Happy](https://leanpub.com/alexandhappy/read)
+library which take the generational approach. After dertermining the grammar for
+my langugae, I'm confident that this solution will be a suitable choice for the
+project. Getting the syntax right with the regex will likely be challenging, but
+doable.
 
 ## Questions
 
