@@ -2,13 +2,35 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+One focus of Tiffany's critique was the audience of my project; although, I had
+alluded to this in my project decription, it was helpful to be explicitly asked
+since I spent more time thinking about it especially in relation to how the
+user will interact with my DSL. Overall, the DSL is aimed at users who are
+comfortable with stage directions and the vocabulary used in theaters. While
+this may pose a slight obstacle when someone from outside of the domain looks
+at something written in my DSL, I will resolve this by adding a vocabulary list
+that is relevant to the keywords in my DSL; the idea is that the syntax and
+overall feel of the languge will be very accessible, so once a user learns
+the theater vocabulary, the rest will feel natural. I had considered making my
+langugae more verbose to mitigate this issue, but I think it is natural for my
+DSL to rely on words from its domain.
+
+At this point I don't see myself incorporating Celtx in any way to my project;
+while it provides guidance on the standard components of a script (which was
+helpful in determining what the structure of my AST for a "script" was), Celtx as a
+product is contained in a Web App that I don't foresee integrating with. If I
+get to the point in my project where I can add a visual interface, I will find
+inspiration from Celtx in the presentation layer, but it will be fundamentally
+different.
+
+Last week, I was not ready to concretly describe the input and output beyound
+the "dream demo", however, in this weeks [[Design and Implementation entry|Design-and-Implementation]]
+I provide more details. The short answer, however, is the input by the user
+will be a digitzed script file, a cue sheet where they have used my external
+DSL to define all the cues, and then the output will be either a text file that
+contains contextual lines with the cue that should be near it or an interactive
+CLI program where the user can step through the cues which will show parts of
+the script "highlighted" and the next cue.
 
 ## Description
 
