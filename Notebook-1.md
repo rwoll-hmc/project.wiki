@@ -69,7 +69,7 @@ originally thought I would write my own, but using a library will (1) force me
 to learn a new technology and method (parser generators vs. parser combinators)
 and (2) help me avoid reimplementing the wheel on a time crunch. After playing
 with Parsec, I decided to experiment with the [Alex/Happy](https://leanpub.com/alexandhappy/read)
-library which take the generational approach. After dertermining the grammar for
+library which takes the generational approach. After dertermining the grammar for
 my langugae, I'm confident that this solution will be a suitable choice for the
 project. Getting the syntax right with the regex will likely be challenging, but
 doable.
@@ -80,8 +80,37 @@ doable.
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+Settling on a syntax and trying to implement it is of utmost importance at this
+point. I have spent time researching and thinking but have not made as much
+concrete progress as I would have liked.
+
+I was trying to get FlowType working in a more strict manner than I think it was
+meant to and this stifled my progress.
+
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+After taking a look at the syntax in the [[Design and Implementation|Design-and-Implementation]]
+what are your thoughts? Is it too complicated or is it visually parseable by
+a human. The idea is to force the syntax to reflect the overall structure.
+
+What parsing libraries have you used? Do you have any tips for using parser
+generators?
+
+In this next week, I would like some help with syntax decisions and determining
+if the verbosity outweighs convenience in the name of readability.
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
++ ~2.5 hours class time working on critiques and ASTs with FlowType
++ ~2 hours more expermental FlowType and attempting to get JavaScript parsing libraries
++ ~1 hours with Haskell experimentation including looking through different parsing
+    libraries
++ ~1 hour looking through example prompt books for cues
++ ~1 hour brainstorming syntax ideas
++ ~2 hours documenting and generating feedback
+
+In the coming week, I think I will plan to spend more of my time making concrete
+progress versus research and brainstorming. I think both of these are important,
+but in order to meet the milestones this is imperative.
