@@ -70,24 +70,24 @@ Departments:
 Act 1:
   Scene 1:
 
-    $ (visual) "Curtain Raises"
-    |-> #LX {123.000} STBY "Optional comment....."
-    |-> #SD {-      } GO   "Optional comment....."
-    |-> #BS {-      } GO   "Optional comment....."
+    (visual) "Curtain Raises"
+      #LX {123.000} STBY "Optional comment....."
+      #SD {-      } GO   "Optional comment....."
+      #BS {-      } GO   "Optional comment....."
 
-    $ (line) @CECIL:"...Harvey Mudd College was founded..."
-    |-> #LX {-      } GO   "Optional comment....."
+    (line) @CECIL:"...Harvey Mudd College was founded..."
+      #LX {-      } GO   "Optional comment....."
 
   Scene 2:
 
-    $ (visual) @ATHENA:ENTR
-    |-> #LX {-      } STBY
+    (visual) @ATHENA:ENTR
+      #LX {-      } STBY
 
-    $ (line) @CECIL:"...Pomona College was founded..."
-    |-> #LX {-      } GO   "Optional comment....."
+    (line) @CECIL:"...Pomona College was founded..."
+      #LX {-      } GO   "Optional comment....."
 
-    $ (visual) @ATHENA:EXIT
-    |-> #LX {-      } STBY
+    (visual) @ATHENA:EXIT
+      #LX {-      } STBY
 ```
 
 In the above example, the user has defined a play with chracters, departments,
